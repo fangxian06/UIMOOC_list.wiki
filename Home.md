@@ -1,4 +1,4 @@
-**分享一些网上能轻松找到的教程，便于自学，不定时更新**
+**需要请自提，便于自学，不定时更新**
 # UI
 > * [麦子学院UI视频教程](https://pan.baidu.com/s/1pvZ-AHBHSuy8Bifc1P1zvw) `1su4`
 > * [高高手之章鱼UI动效](https://pan.baidu.com/s/1zUtVMHYLWYHBIPFMBtrSpg) `7z2x`
