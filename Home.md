@@ -7,7 +7,7 @@
 > * [达内UI设计](https://pan.baidu.com/s/1j1bdrd1S3VJlLnpSCdBQMw)  `5vqi`
 > * [[像素范儿] UI设计全能班(170314期）](https://pan.baidu.com/s/1iojMlipEhPeqZiqi7kM-MA) `t692` _[av22343962 （一部分）](https://www.bilibili.com/video/av22343962)_
 > * [BIGD 牛魔王](https://pan.baidu.com/s/1NbAPAk8NiYrB14pEnSJTmQ) `84jc` _[av18149501](https://www.bilibili.com/video/av18149501)_
-> * [MICU UI设计](https://pan.baidu.com/s/1_oi1vqi3o91GGk83pWAuzQ) `lgwm`
+> * [MICU UI设计](https://pan.baidu.com/s/1QdWXMZprbu5-YIimUQeskg) `jszs`
 > * [优设木鼠UI班](https://pan.baidu.com/s/1pElVyDj6gVdsJvZ_KGK2-g) `0ohx` _[av24182458](https://www.bilibili.com/video/av24182458)_
 > * [优设2016郁闷的鸡动效设计](https://pan.baidu.com/s/1trouXxMnAL3mEReKs3l4-g) `021f`
 > * [郗鉴ui教程特训班](https://pan.baidu.com/s/1J6EOD30YXSCBuOyOH-l_pQ) `j769`
