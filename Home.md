@@ -11,14 +11,20 @@
 > * [优设2016郁闷的鸡动效设计](https://pan.baidu.com/s/1trouXxMnAL3mEReKs3l4-g) `021f`
 > * [郗鉴ui教程特训班](https://pan.baidu.com/s/1J6EOD30YXSCBuOyOH-l_pQ) `j769`
 > * [网易UI设计师微专业](https://pan.baidu.com/s/1s2djO8YDwEceugNjw3nm9w) `e5q2`_[av18121630](https://www.bilibili.com/video/av18121630)_
+[高高手EthankDesign UI设计进阶班  _av26216513_](https://www.bilibili.com/video/av26216513)
 ## 字体
 > * [张佳佳字体设计](https://pan.baidu.com/s/1Pp557zVkB_o2TEY-NUqBbw) `g7wm`
 > * [高高手刘兵克字体设计 _av29360580_](https://www.bilibili.com/video/av29360580)
+> * [开心老头字体设计六脉神剑  _av26332966_](https://www.bilibili.com/video/av26332966)
+> * [开心老头字体设计之字库改造法  _av28174190_](https://www.bilibili.com/video/av28174190)
+> * [开心老头字体设计商业字体  _av26067368_](https://www.bilibili.com/video/av26067368)
 ## 其它
 > * [网易微专业 交互设计](https://pan.baidu.com/s/158FMkBMxbxwbBwemDI8u5w) `mv8m`
 > * [高高手刘痕版式设计 _av29965177_](https://www.bilibili.com/video/av29965177)
 > * [梁景红色彩设计法则 ](https://pan.baidu.com/s/1G-Z9jRBGJEu1RIu394PEog) `guy1`_[av10186509](https://www.bilibili.com/video/av10186509)_
 > * [开心老头平面设计全套](https://pan.baidu.com/s/1n75it-PQk4VBn3PrYqNJmg) `hyc0`_[av22662180](https://www.bilibili.com/video/av22662180)_
+[高高手图标设计基础  _av28076363]_(https://www.bilibili.com/video/av28076363)
+[胡晓波的LOGO课  _av26319340_](https://www.bilibili.com/video/av26319340)
 ## 软件
 > * [敬伟**Photoshop** _av18792821_](https://www.bilibili.com/video/av18792821) `适合没有接触过PS的小白，非常详细`
 > * [oeasy的**Photoshop**教程 _av875977_](https://www.bilibili.com/video/av875977)`略长，适合零基础小白`
@@ -26,15 +32,17 @@
 > * [oeasy的**illustrator**教程 _av7638215_](https://www.bilibili.com/video/av7638215) `略长,学过ps之后，ai还是很简单的，可以根据案例摸索`
 > * [**AE**零基础入门 _av6719169_](https://www.bilibili.com/video/av6719169) `适合零基础`
 > * [李涛 **AE**（cc）教程全集 _av3026032_](https://www.bilibili.com/video/av3026032)
+> * [白无常**C4D**基础教程  _av25303186_](https://www.bilibili.com/video/av25303186)
 > * [郭术生**C4D**四部曲 _av20776591_](https://www.bilibili.com/video/av20776591) `适合零基础`
 > * [[像素范儿] **Sketch**：UI设计利器 ](https://pan.baidu.com/s/1ZN8XQ94e-xSHE8KmNFaVpg) `o0xu` _[_av25376468_](https://www.bilibili.com/video/av25376468/)_
-
-# 绘画
+> * [高高手Principle·交互动效制作基础   _av28172792_](https://www.bilibili.com/video/av28172792)
+# 绘画/插画
 > * [高高手AI商业插画 _av18466025_](https://www.bilibili.com/video/av18466025)
 > * [高高手王云飞素描](https://pan.baidu.com/s/1B7UJhm6RlGKZy1KYnIx3Ew) `w9c7`_[av24132378](https://www.bilibili.com/video/av24132378)_
 > * [范丽琴手绘三期曼视觉](https://pan.baidu.com/s/1uVWILmu4Dgx2B_g99ELLCQ) `lobz`
 > * [杰克手绘课](https://pan.baidu.com/s/1huJ8Qh5EJUXxoEpHEQ1P0w) `t9qb`
 > * [马骁插画学AI](https://pan.baidu.com/s/1KyemIAsaVPa3EbrvO4GjSA) `q2ce`
+[高高手AI商业插画：扁平风插图绘制  av24485919](https://www.bilibili.com/video/av24485919)
 # 摄影
 > * [[李涛] 数码摄影后期高手之路](https://pan.baidu.com/s/1LC4w_wMKZkh_Zbk4_do1jQ) `k3bj`_[av28239545](https://www.bilibili.com/video/av28239545)_
 > * [高高手刘杨2016造像之术](https://pan.baidu.com/s/1odKvf0bEMFBsKXR_EQA83g) `s435`[av29040997](https://www.bilibili.com/video/av29040997)
