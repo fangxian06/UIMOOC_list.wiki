@@ -38,7 +38,8 @@
 > * [高高手Principle·交互动效制作基础   _av28172792_](https://www.bilibili.com/video/av28172792)
 # 绘画/插画
 > * [高高手AI商业插画 _av18466025_](https://www.bilibili.com/video/av18466025)
-> * [高高手王云飞素描](https://pan.baidu.com/s/1B7UJhm6RlGKZy1KYnIx3Ew) `w9c7`_[av24132378](https://www.bilibili.com/video/av24132378)_
+> * [高高手王云飞从零开始学素描（基础篇） _av24129168_](https://www.bilibili.com/video/av24129168)
+> * [高高手王云飞从零开始学素描（人像篇）](https://pan.baidu.com/s/1B7UJhm6RlGKZy1KYnIx3Ew) `w9c7`_[av24132378](https://www.bilibili.com/video/av24132378)_
 > * [范丽琴手绘三期曼视觉](https://pan.baidu.com/s/1uVWILmu4Dgx2B_g99ELLCQ) `lobz`
 > * [杰克手绘课](https://pan.baidu.com/s/1huJ8Qh5EJUXxoEpHEQ1P0w) `t9qb`
 > * [马骁插画学AI](https://pan.baidu.com/s/1KyemIAsaVPa3EbrvO4GjSA) `q2ce`
