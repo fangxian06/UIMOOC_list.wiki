@@ -44,6 +44,8 @@
 > * [杰克手绘课](https://pan.baidu.com/s/1huJ8Qh5EJUXxoEpHEQ1P0w) `t9qb`
 > * [马骁插画学AI](https://pan.baidu.com/s/1KyemIAsaVPa3EbrvO4GjSA) `q2ce`
 > * [高高手AI商业插画：扁平风插图绘制  av24485919](https://www.bilibili.com/video/av24485919)
+> * [天下网课：素描基础  av11367346](https://www.bilibili.com/video/av11367346)
+
 # 摄影
 > * [[李涛] 数码摄影后期高手之路](https://pan.baidu.com/s/1LC4w_wMKZkh_Zbk4_do1jQ) `k3bj`_[av28239545](https://www.bilibili.com/video/av28239545)_
 > * [高高手刘杨2016造像之术](https://pan.baidu.com/s/1odKvf0bEMFBsKXR_EQA83g) `s435`[av29040997](https://www.bilibili.com/video/av29040997)
@@ -52,6 +54,5 @@
 # 产品经理 
 > * [麦子学院产品经理](https://pan.baidu.com/s/1CClANR29HlMwzPeCSP2YCA) `zcsh` _[av13858448](https://www.bilibili.com/video/av13858448)_
 > * [网易微专业产品经理](https://pan.baidu.com/s/1ARq4KDcUbRD4yI7YJA7p3g) `dj80`
-
 ***
 结尾广告：🐧🐧群：755945660
