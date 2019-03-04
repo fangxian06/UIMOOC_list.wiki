@@ -5,6 +5,7 @@
 > * [麦子学院UI视频教程](https://pan.baidu.com/s/1pvZ-AHBHSuy8Bifc1P1zvw) `1su4` _[av20858250](https://www.bilibili.com/video/av20858250)_
 > * [高高手之章鱼UI动效](https://pan.baidu.com/s/1zUtVMHYLWYHBIPFMBtrSpg) `7z2x` _[av14351233](https://www.bilibili.com/video/av14351233)_
 > * [[像素范儿] UI设计全能班(170314期）](https://pan.baidu.com/s/1iojMlipEhPeqZiqi7kM-MA) `t692` _[av22343962 （一部分）](https://www.bilibili.com/video/av22343962)_
+> * [[像素范儿] UI设计全能班(180725期）](https://pan.baidu.com/s/1FfyeX8XgTanRRNAc3CeNnw ) `g0kg` 
 > * [BIGD 牛魔王](https://pan.baidu.com/s/1NbAPAk8NiYrB14pEnSJTmQ) `84jc` _[av18149501](https://www.bilibili.com/video/av18149501)_
 > * [MICU UI设计](https://pan.baidu.com/s/1_oi1vqi3o91GGk83pWAuzQ) `lgwm`
 > * [优设木鼠UI班](https://pan.baidu.com/s/1pElVyDj6gVdsJvZ_KGK2-g) `0ohx` _[av24182458](https://www.bilibili.com/video/av24182458)_
